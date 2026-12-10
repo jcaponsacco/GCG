@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+  <!-- Page metadata and linked resources -->
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta
+      name="description"
+      content="Meet Get Certified Global, a certification delivery partner supporting individuals and organizations worldwide."
+    >
+    <title>About Us | Get Certified Global</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="aboutus.css">
+    <script src="script.js" defer></script>
+    <script src="aboutus.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <!-- Global navigation and logo -->
+      <header class="site-header" id="siteHeader">
+        <a class="brand" href="index.html" aria-label="Get Certified Global gateway">
+        <img
+          src="assets/getcertifiedglobal_logo.png"
+          alt="Get Certified Global — Exams from Anywhere"
+          width="2172"
+          height="724"
+        >
+      </a>
+        <!-- Desktop navigation -->
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="individuals.html">Home</a>
+          <div class="nav-dropdown">
+            <button
+              class="nav-trigger"
+              type="button"
+              aria-expanded="false"
+              aria-controls="certificationsDropdown"
+            >
+            Certifications <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+            <div class="dropdown-panel" id="certificationsDropdown" hidden>
+              <p class="dropdown-label">CERTIFICATIONS</p>
+              <a href="individuals.html#certification-storefront">Browse all certifications <span aria-hidden="true">↗</span></a>
+              <a href="#" data-demo-link>Microsoft Office Specialist</a>
+              <a href="#" data-demo-link>IT &amp; technology</a>
+              <a href="#" data-demo-link>Creative &amp; design</a>
+              <a href="#" data-demo-link>Practice tests &amp; preparation</a>
+            </div>
+          </div>
+          <a href="proctorfeefree.html">Proctor Fee FREE</a>
+          <a
+            href="https://getcertifiedglobal.com/test-center-locator/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Test Center Locations
+          </a>
+          <div class="nav-dropdown">
+            <button
+              class="nav-trigger"
+              type="button"
+              aria-expanded="false"
+              aria-controls="resourcesDropdown"
+            >
+            Resources <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+            <div class="dropdown-panel" id="resourcesDropdown" hidden>
+              <p class="dropdown-label">HELP &amp; RESOURCES</p>
+              <a href="howitworks.html">How remote testing works</a>
+              <a href="#" data-demo-link>Frequently asked questions</a>
+              <a href="mailto:customercare@getcertifiedglobal.com">Contact support</a>
+              <a href="aboutus.html" aria-current="page">About Us</a>
+            </div>
+          </div>
+        </nav>
+        <div class="header-actions">
+          <a
+            class="shop-button"
+            href="https://live.vcita.com/site/getcertifiedglobal/online-scheduling"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Schedule Now
+          </a>
+          <button
+            class="icon-button mobile-menu-button"
+            id="menuToggle"
+            type="button"
+            aria-label="Open menu"
+            aria-controls="mobileMenu"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+      <div class="header-space" id="headerSpace" aria-hidden="true"></div>
+      <!-- RESTORED V1.13 / TRUST INDICATOR — a standalone, non-sticky strip. It retracts as the navigation becomes a pill. -->
+      <!-- Animated certification trust strip -->
+      <div
+        class="trust-strip"
+        id="trustStrip"
+        aria-label="Get Certified Global: over 25,000 certification exams delivered since 2021. Exams From Anywhere. Success Everywhere."
+      >
+        <div class="trust-strip-inner">
+          <svg class="trust-strip-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M12 2.7 19.5 6v5.7c0 4.4-2.8 7.5-7.5 9.6-4.7-2.1-7.5-5.2-7.5-9.6V6L12 2.7Z"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+            />
+            <path
+              d="m8.6 11.6 2.25 2.25 4.7-4.75"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="trust-strip-number" id="trustCount" aria-hidden="true">25,000+</span>
+          <span class="trust-strip-description">certification exams delivered <span class="trust-strip-since">since 2021</span></span>
+          <span class="trust-strip-divider" aria-hidden="true">|</span>
+          <span class="trust-strip-tagline">Exams From Anywhere <span class="trust-strip-tagline-divider" aria-hidden="true">|</span> Success Everywhere.</span>
+        </div>
+      </div>
+      <!-- Mobile navigation -->
+      <nav class="mobile-nav" id="mobileMenu" aria-label="Mobile navigation" hidden>
+        <a href="individuals.html">Home</a>
+        <div class="mobile-dropdown">
+          <button
+            type="button"
+            class="mobile-dropdown-trigger"
+            aria-expanded="false"
+            aria-controls="mobileCertifications"
+          >Certifications <span aria-hidden="true">⌄</span></button>
+          <div class="mobile-dropdown-panel" id="mobileCertifications" hidden>
+            <a href="individuals.html#certification-storefront">Browse all certifications ↗</a>
+            <a href="#" data-demo-link>Microsoft Office Specialist</a>
+            <a href="#" data-demo-link>IT &amp; technology</a>
+            <a href="#" data-demo-link>Creative &amp; design</a>
+            <a href="#" data-demo-link>Practice tests &amp; preparation</a>
+          </div>
+        </div>
+        <a href="proctorfeefree.html">Proctor Fee FREE</a>
+        <a
+          href="https://getcertifiedglobal.com/test-center-locator/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Test Center Locations
+        </a>
+        <div class="mobile-dropdown">
+          <button
+            type="button"
+            class="mobile-dropdown-trigger"
+            aria-expanded="false"
+            aria-controls="mobileResources"
+          >Resources <span aria-hidden="true">⌄</span></button>
+          <div class="mobile-dropdown-panel" id="mobileResources" hidden>
+            <a href="howitworks.html">How remote testing works</a>
+            <a href="#" data-demo-link>Frequently asked questions</a>
+            <a href="mailto:customercare@getcertifiedglobal.com">Contact support</a>
+            <a href="aboutus.html" aria-current="page">About Us</a>
+          </div>
+        </div>
+      </nav>
+      <!-- Main page content -->
+      <main class="about-page">
+        <!-- About Us hero -->
+        <section class="about-hero">
+          <div class="about-wrap about-hero-grid">
+            <div>
+              <p class="about-eyebrow">ABOUT GET CERTIFIED GLOBAL</p>
+              <h1>Building Certified Workforces.<br><span>Expanding Global Opportunities.</span></h1>
+              <p class="about-lead">
+                We help people and organizations validate skills, develop talent and access
+                professional credentials in a changing global economy.
+              </p>
+              <div class="about-actions">
+                <a class="about-btn" href="#our-story">Discover Our Story ↓</a>
+                <a
+                  class="about-btn about-outline"
+                  href="mailto:customercare@getcertifiedglobal.com"
+                >
+                  Contact Us ↗
+                </a>
+              </div>
+            </div>
+            <div class="about-hero-art about-connected-talent">
+              <img
+                class="about-talent-photo"
+                src="assets/aboutus-connected-talent.webp"
+                width="1536"
+                height="1024"
+                alt="Illustrative scene of a student and experienced professionals collaborating around a laptop in a bright learning environment"
+              >
+              <svg
+                class="about-network-overlay"
+                viewBox="0 0 600 400"
+                preserveAspectRatio="xMidYMid slice"
+                fill="none"
+                aria-hidden="true"
+              >
+                <g stroke="#d0f140" stroke-width="1.5" opacity=".62">
+                  <ellipse cx="492" cy="165" rx="170" ry="145"/>
+                  <ellipse cx="492" cy="165" rx="72" ry="145"/>
+                  <path d="M322 165h340M347 95h290M347 235h290"/>
+                </g>
+                <path d="M25 373Q300 258 590 315" stroke="#f4d35e" stroke-width="2"/>
+                <circle cx="25" cy="373" r="4" fill="#f4d35e"/>
+                <circle cx="590" cy="315" r="4" fill="#f4d35e"/>
+              </svg>
+            </div>
+          </div>
+        </section>
+        <!-- Our story -->
+        <section class="about-section" id="our-story">
+          <div class="about-wrap about-split">
+            <div>
+              <p class="about-eyebrow">OUR STORY</p>
+              <h2>Local roots.<br><span>Global reach.</span></h2>
+            </div>
+            <div>
+              <p>
+                From its Jacksonville, Florida headquarters, Get Certified Global builds on Get
+                Certified America’s experience to support certification candidates worldwide.
+              </p>
+              <p>
+                Our remote exam delivery experience spans education, business, government and
+                military communities, connecting learners and professionals to recognized
+                credentials wherever they live, learn, work or serve.
+              </p>
+            </div>
+          </div>
+        </section>
+        <!-- Certification services -->
+        <section class="about-section about-services">
+          <div class="about-wrap about-split">
+            <div>
+              <p class="about-eyebrow">MORE THAN A TESTING PROVIDER</p>
+              <h2>A partner for the <span>entire certification journey.</span></h2>
+              <p>
+                We simplify program administration and help organizations develop credentialed,
+                contract-ready teams through a single delivery relationship.
+              </p>
+            </div>
+            <ul class="about-service-list">
+              <li>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="18"/>
+                <path d="m15 24 6 6 12-13"/>
+                </svg>Certification strategy and workforce planning</li>
+              <li>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="18"/>
+                <path d="m15 24 6 6 12-13"/>
+                </svg>Training recommendations</li>
+              <li>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="18"/>
+                <path d="m15 24 6 6 12-13"/>
+                </svg>Exam vouchers</li>
+              <li>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="18"/>
+                <path d="m15 24 6 6 12-13"/>
+                </svg>Scheduling</li>
+              <li>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="18"/>
+                <path d="m15 24 6 6 12-13"/>
+                </svg>Secure remote proctoring</li>
+              <li>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="18"/>
+                <path d="m15 24 6 6 12-13"/>
+                </svg>Reporting</li>
+            </ul>
+          </div>
+        </section>
+        <!-- Why organizations choose GCG -->
+        <section class="about-why">
+          <div class="about-wrap about-heading">
+            <p class="about-eyebrow">WHY ORGANIZATIONS CHOOSE GCG</p>
+            <h2>Experience. Flexibility. <span>Personalized service.</span></h2>
+          </div>
+          <div class="about-benefits">
+            <article tabindex="0">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="18"/>
+                <path d="m15 24 6 6 12-13"/>
+              </svg>
+              <h3>One trusted partner</h3>
+              <p>Coordinate the full certification lifecycle.</p>
+            </article>
+            <article tabindex="0">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <rect x="7" y="10" width="34" height="32" rx="3"/>
+                <path d="M7 19h34M16 5v10M32 5v10m-15 15 5 5 10-10"/>
+              </svg>
+              <h3>Flexible delivery</h3>
+              <p>Support candidates across countries and time zones.</p>
+            </article>
+            <article tabindex="0">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M24 4 40 11v13c0 10-9 17-16 20C17 41 8 34 8 24V11zM16 24l6 6 11-12"/>
+              </svg>
+              <h3>Secure testing</h3>
+              <p>Professional remote proctors and dedicated support.</p>
+            </article>
+            <article tabindex="0">
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M7 7v34h35M14 34V25h6v9m5 0V18h6v16m5 0V10h6v24"/>
+              </svg>
+              <h3>Built to scale</h3>
+              <p>Certification programs for organizations of every size.</p>
+            </article>
+          </div>
+        </section>
+        <!-- Who we serve -->
+        <section class="about-section about-audiences">
+          <div class="about-wrap">
+            <div class="about-heading">
+              <p class="about-eyebrow">WHO WE SERVE</p>
+              <h2>Supporting talent <span>wherever it grows.</span></h2>
+            </div>
+            <div class="about-audience-grid">
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M24 12C17 6 8 7 5 9v29c8-3 14-2 19 3 5-5 11-6 19-3V9c-3-2-12-3-19 3v29"/>
+                </svg>
+                <h3>Universities and Colleges</h3>
+              </article>
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <rect x="5" y="14" width="38" height="28" rx="3"/>
+                  <path d="M17 14V7h14v7M5 25h38M21 25v5h6v-5"/>
+                </svg>
+                <h3>Corporate Learning &amp; Development Teams</h3>
+              </article>
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M24 4 40 11v13c0 10-9 17-16 20C17 41 8 34 8 24V11zM16 24l6 6 11-12"/>
+                </svg>
+                <h3>Government Contractors</h3>
+              </article>
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M7 7v34h35M14 34V25h6v9m5 0V18h6v16m5 0V10h6v24"/>
+                </svg>
+                <h3>Workforce Development Organizations</h3>
+              </article>
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="24" r="18"/>
+                  <circle cx="24" cy="24" r="10"/>
+                  <circle cx="24" cy="24" r="3"/>
+                </svg>
+                <h3>Military Installations and Education Centers</h3>
+              </article>
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="14" r="6"/>
+                  <path d="M11 39v-5a13 13 0 0 1 26 0v5M5 29a8 8 0 0 1 6-8m32 8a8 8 0 0 0-6-8"/>
+                </svg>
+                <h3>Veterans and Military Families</h3>
+              </article>
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="24" r="18"/>
+                  <path d="M6 24h36M24 6c-14 12-14 24 0 36M24 6c14 12 14 24 0 36"/>
+                </svg>
+                <h3>International Training Providers</h3>
+              </article>
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="24" r="18"/>
+                  <path d="m15 24 6 6 12-13"/>
+                </svg>
+                <h3>Professional Associations</h3>
+              </article>
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="14" r="6"/>
+                  <path d="M11 39v-5a13 13 0 0 1 26 0v5M5 29a8 8 0 0 1 6-8m32 8a8 8 0 0 0-6-8"/>
+                </svg>
+                <h3>Individual Professionals and Career Seekers</h3>
+              </article>
+            </div>
+          </div>
+        </section>
+        <!-- Section: about section -->
+        <section class="about-section">
+          <div class="about-wrap">
+            <div class="about-heading">
+              <p class="about-eyebrow">WHAT DRIVES US</p>
+              <h2>Our mission, vision <span>and promise.</span></h2>
+            </div>
+            <div class="about-values">
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="24" r="18"/>
+                  <circle cx="24" cy="24" r="10"/>
+                  <circle cx="24" cy="24" r="3"/>
+                </svg>
+                <h3>Our Mission</h3>
+                <p>
+                  Make professional certification simple, secure and accessible worldwide, while
+                  preparing skilled workforces for the global economy.
+                </p>
+              </article>
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="24" r="18"/>
+                  <path d="M6 24h36M24 6c-14 12-14 24 0 36M24 6c14 12 14 24 0 36"/>
+                </svg>
+                <h3>Our Vision</h3>
+                <p>
+                  Become the most trusted delivery partner for credentials that advance careers and
+                  strengthen organizations.
+                </p>
+              </article>
+              <article>
+                <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <circle cx="24" cy="14" r="6"/>
+                  <path d="M11 39v-5a13 13 0 0 1 26 0v5M5 29a8 8 0 0 1 6-8m32 8a8 8 0 0 0-6-8"/>
+                </svg>
+                <h3>Our Promise</h3>
+                <p>
+                  Help individuals realize their potential and organizations build stronger teams
+                  through professional certification.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+        <!-- Closing call to action -->
+        <section class="about-section about-close">
+          <div class="about-wrap about-close-panel">
+            <div>
+              <p class="about-eyebrow">YOUR NEXT OPPORTUNITY</p>
+              <h2>Let's build a more certified workforce.</h2>
+              <p>
+                Discover your next credential or talk to our team about your organization’s
+                certification needs.
+              </p>
+            </div>
+            <div class="about-actions">
+              <a class="about-btn" href="individuals.html#certification-storefront">Explore Certifications →</a>
+              <a class="about-btn about-outline" href="mailto:customercare@getcertifiedglobal.com">
+                Contact Us ↗
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <!-- Main footer -->
+      <footer class="gcg-footer" id="site-footer" aria-labelledby="footer-heading">
+        <div class="footer-topline" aria-hidden="true"></div>
+        <div class="footer-inner">
+          <!-- Footer introduction and signup -->
+          <div class="footer-heading-row">
+            <div class="footer-intro">
+              <p class="footer-eyebrow">STAY CONNECTED</p>
+              <h2 id="footer-heading">Your next opportunity<br><em>starts here.</em></h2>
+              <p>
+                Explore new certifications, exam resources, and helpful updates from Get Certified
+                Global.
+              </p>
+            </div>
+            <form
+              class="footer-signup"
+              id="footerSignup"
+              novalidate
+              data-pending-destination="newsletter"
+            >
+              <label for="footerEmail">Sign up for updates</label>
+              <div class="footer-input-wrap">
+              <input
+                id="footerEmail"
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="Your email address"
+                required
+                aria-describedby="footerConsent footerSignupStatus"
+              >
+              <button
+                type="submit"
+                aria-disabled="true"
+                aria-label="Request subscription"
+                title="Request subscription"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+              </button>
+            </div>
+              <p class="footer-fineprint" id="footerConsent">
+                Newsletter study only — signup is not connected to a mailing platform.
+              </p>
+              <p
+                class="footer-form-status"
+                id="footerSignupStatus"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+          <!-- Footer link columns -->
+          <div class="footer-columns">
+            <!-- Footer: Explore -->
+            <div class="footer-column">
+              <h3>Explore</h3>
+              <a href="individuals.html#certification-storefront">Find a certification</a>
+              <a
+                href="https://getcertified.store/collections/all"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Purchase vouchers <span aria-hidden="true">↗</span></a>
+              <a href="proctorfeefree.html">Proctor Fee FREE</a>
+            </div>
+            <!-- Footer: Resources -->
+            <div class="footer-column">
+              <h3>Resources</h3>
+              <a href="https://getcertified.store/" target="_blank" rel="noopener noreferrer">GCG storefront <span aria-hidden="true">↗</span></a>
+              <a
+                href="https://live.vcita.com/site/getcertifiedglobal/online-scheduling"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Schedule Now <span aria-hidden="true">↗</span></a>
+              <button
+                type="button"
+                class="footer-demo-link"
+                data-footer-demo="Frequently asked questions"
+              >FAQs <span class="footer-coming">Coming soon</span></button>
+            </div>
+            <!-- Footer: Contact -->
+            <div class="footer-column footer-contact">
+              <h3>Contact</h3>
+              <p>Questions about exams, vouchers, or remote testing?</p>
+              <a class="footer-email" href="mailto:customercare@getcertifiedglobal.com">
+                customercare@getcertifiedglobal.com
+              </a>
+            </div>
+            <!-- Footer: Connect with us -->
+            <div class="footer-column footer-social-column">
+              <h3>Connect with us</h3>
+              <p>Follow our latest certification and career updates.</p>
+              <div class="footer-socials" aria-label="Social channels — links pending verification">
+                <button
+                  type="button"
+                  aria-label="Instagram — link pending"
+                  aria-disabled="true"
+                  data-pending-destination="Instagram profile"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.6" cy="6.5" r=".9" fill="currentColor" stroke="none"/>
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  aria-label="YouTube — link pending"
+                  aria-disabled="true"
+                  data-pending-destination="YouTube channel"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2.5" y="5.5" width="19" height="13" rx="4"/>
+                    <path d="m10 9 5 3-5 3Z"/>
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  aria-label="TikTok — link pending"
+                  aria-disabled="true"
+                  data-pending-destination="TikTok profile"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M14 3c.5 3.6 2.5 5.6 6 5.6v3.4c-2.3 0-4.2-.8-5.9-2.1V16a6 6 0 1 1-6-6v3.5a2.5 2.5 0 1 0 2.5 2.5V3Z"
+                    />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  aria-label="X — link pending"
+                  aria-disabled="true"
+                  data-pending-destination="X profile"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 3h3.5L20 21h-3.5L4 3ZM20 3 4 21"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- Legal and utility bar -->
+      <section class="gcg-legal-band" aria-label="Legal information">
+        <div class="gcg-legal-band__inner">
+          <div class="footer-bottom">
+            <div class="footer-bottom-left">
+              <p class="footer-copyright">© 2026 Get Certified Global.</p>
+              <p class="footer-legal">
+                <button
+                  type="button"
+                  aria-disabled="true"
+                  data-pending-destination="Privacy policy"
+                >
+                  Privacy policy
+                </button>
+                <button
+                  type="button"
+                  aria-disabled="true"
+                  data-pending-destination="Terms of service"
+                >
+                  Terms
+                </button>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="toast" id="demoToast" role="status" aria-live="polite"></div>
+  </body>
+</html>

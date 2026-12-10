@@ -1,0 +1,419 @@
+/* V1.26 — Option B diagonal gateway. Independent photography and overlays. */
+
+/* --- Gateway layout and controls — main --- */
+.gateway-main {
+  padding: 38px 0 0;
+  background: #fff;
+}
+
+/* --- Gateway layout and controls — intro --- */
+.gateway-intro {
+  text-align: center;
+  padding: 0 24px 30px;
+}
+.gateway-intro p {
+  font-size: 12px;
+  letter-spacing: .18em;
+  font-weight: 850;
+  color: var(--benefit-green);
+  margin: 0 0 14px;
+}
+.gateway-intro h1 {
+  font-size: clamp(30px,4vw,56px);
+  line-height: 1.1;
+  white-space: normal;
+  color: #0e3360;
+  margin: 0;
+  letter-spacing: -.045em;
+}
+.gateway-intro h1 em {
+  font-style: normal;
+  color: var(--benefit-green);
+}
+
+/* --- Gateway diagonal split --- */
+.split-stage {
+  --split-top: 55%;
+  --split-bottom: 45%;
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(440px,43vw,610px);
+  background: #0e3360;
+  overflow: hidden;
+}
+
+/* --- Gateway audience panels --- */
+.audience {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  color: #fff;
+  text-decoration: none;
+  isolation: isolate;
+}
+.audience.individual {
+  clip-path: polygon(0 0,var(--split-top) 0,var(--split-bottom) 100%,0 100%);
+  background: #214a28;
+}
+.audience.organization {
+  clip-path: polygon(var(--split-top) 0,100% 0,100% 100%,var(--split-bottom) 100%);
+  background: #0e3360;
+}
+.audience .photo,
+.audience .overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* --- Gateway student panel --- */
+.individual .photo {
+  right: 42%;
+  background: url("assets/approved-student-hero.webp") 72% center/cover no-repeat;
+}
+
+/* --- Corporate or gateway organizational styling --- */
+.organization .photo {
+  left: 44%;
+  background: url("assets/gateway-institutional-complex.webp") center 38%/cover no-repeat;
+}
+
+/* --- Gateway student panel --- */
+.individual .overlay {
+  right: 42%;
+  background: linear-gradient(
+    0deg,
+    rgba(12,52,26,.98) 0%,
+    rgba(18,62,33,.88) 26%,
+    rgba(18,62,33,.18) 72%,
+    transparent 100%
+  );
+}
+
+/* --- Corporate or gateway organizational styling --- */
+.organization .overlay {
+  left: 44%;
+  background: linear-gradient(
+    0deg,
+    rgba(9,36,66,.98) 0%,
+    rgba(14,51,96,.90) 29%,
+    rgba(14,51,96,.20) 72%,
+    transparent 100%
+  );
+}
+
+/* --- Gateway audience panels --- */
+.audience-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  position: relative;
+  width: 39%;
+  padding: 0 0 clamp(30px,4vw,64px);
+  margin-left: 5%;
+  z-index: 2;
+}
+
+/* --- Corporate or gateway organizational styling --- */
+.organization .audience-copy {
+  margin-left: 55%;
+  width: 40%;
+}
+
+/* --- Kicker --- */
+.kicker {
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: .15em;
+  color: #f4d35e;
+}
+
+/* --- Gateway audience panels --- */
+.audience-title {
+  font-size: clamp(34px,4.1vw,59px);
+  font-weight: 850;
+  line-height: 1.02;
+  letter-spacing: -.045em;
+}
+.audience-desc {
+  font-size: clamp(14px,1.35vw,19px);
+  line-height: 1.45;
+  max-width: 390px;
+  color: #fff;
+}
+.audience-action,
+.schedule-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 13px 20px;
+  min-height: 48px;
+  background: #fff;
+  color: #0e3360;
+  border: 2px solid #296a3c;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 800;
+  transition: background-color 200ms,color 200ms,border-color 200ms;
+}
+.audience:hover .audience-action,
+.audience:focus-visible .audience-action,
+.schedule-cta:hover,
+.schedule-cta:focus-visible {
+  background: var(--benefit-yellow);
+  color: #0e3360;
+  border-color: #296a3c;
+}
+.audience:focus-visible .audience-action {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+/* --- Gateway divider --- */
+.seam {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  clip-path: polygon(
+    calc(var(--split-top) - .5px) 0,
+    calc(var(--split-top) + .5px) 0,
+    calc(var(--split-bottom) + .5px) 100%,
+    calc(var(--split-bottom) - .5px) 100%
+  );
+  background: #f4d35e;
+}
+
+/* --- Schedule band --- */
+.schedule-band {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 25px 20px;
+  background: #edf4e9;
+  color: #0e3360;
+  font-weight: 750;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+/* --- Circle dot --- */
+.circle-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #3f7727;
+  margin-right: 7px;
+}
+
+/* --- Schedule cta --- */
+.schedule-cta {
+  background: #3f7727;
+  color: #fff;
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:760px) {
+  .gateway-main {
+    padding-top: 28px;
+  }
+  .split-stage {
+    display: grid;
+    min-height: 0;
+  }
+  .audience.individual,
+  .audience.organization {
+    position: relative;
+    inset: auto;
+    clip-path: none;
+    min-height: 420px;
+  }
+  .individual .photo,
+  .individual .overlay,
+  .organization .photo,
+  .organization .overlay {
+    inset: 0;
+  }
+  .individual .photo {
+    background-position: 75% center;
+  }
+  .organization .photo {
+    background-position: center 45%;
+  }
+  .audience-copy,
+  .organization .audience-copy {
+    width: 88%;
+    margin-left: 6%;
+    padding-bottom: 28px;
+  }
+  .seam {
+    display: none;
+  }
+  .organization {
+    border-top: 1px solid #f4d35e;
+  }
+  .schedule-band {
+    gap: 12px;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .gateway-page * {
+    transition: none !important;
+  }
+}
+/* V1.27 — Gateway-only focused navigation and compact footer. */
+
+/* --- Gateway layout and controls — page --- */
+.gateway-page .header-actions {
+  margin-left: auto;
+  gap: 18px;
+  min-width: 0;
+}
+
+/* --- Gateway layout and controls — voucher --- */
+.gateway-voucher-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--gcg-navy);
+  line-height: 1.25;
+  text-align: right;
+}
+
+/* --- Gateway layout and controls — intro --- */
+.gateway-intro .gateway-lead {
+  font-size: clamp(15px,1.4vw,19px);
+  font-weight: 450;
+  letter-spacing: 0;
+  line-height: 1.5;
+  color: #40566a;
+  max-width: 850px;
+  margin: 15px auto 0;
+}
+
+/* --- Gateway layout and controls — page --- */
+.gateway-page .footer-inner {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.gateway-page .footer-columns {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 32px;
+  padding: 34px 0;
+  border: 0;
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:800px) {
+  .gateway-page .header-actions {
+    gap: 9px;
+  }
+  .gateway-voucher-label {
+    font-size: 11px;
+    max-width: 130px;
+  }
+  .gateway-page .site-header .brand {
+    width: clamp(110px,25vw,185px);
+  }
+}
+@media (max-width:420px) {
+  .gateway-page .header-actions {
+    gap: 6px;
+  }
+  .gateway-voucher-label {
+    font-size: 10px;
+    max-width: 90px;
+  }
+  .gateway-page .site-header .brand {
+    width: 105px;
+  }
+  .gateway-page .site-header .shop-button {
+    padding: 7px 8px;
+    font-size: 11px;
+  }
+}
+@media (max-width:560px) {
+  .gateway-page .footer-columns {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 28px 0;
+  }
+}
+/* V1.28 — audience-first hierarchy and centered gateway footer. */
+
+/* --- Gateway layout and controls — page --- */
+.gateway-page .audience-title {
+  font-size: clamp(32px,3.5vw,52px);
+  font-weight: 850;
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  color: var(--benefit-yellow);
+  overflow-wrap: normal;
+}
+.gateway-page .audience-tagline {
+  font-size: clamp(19px,2vw,28px);
+  font-weight: 750;
+  line-height: 1.2;
+  color: #fff;
+}
+.gateway-page .audience-desc {
+  font-size: clamp(13px,1.15vw,16px);
+  line-height: 1.45;
+}
+.gateway-page .audience-action {
+  font-size: 13px;
+}
+.gateway-page .footer-columns .footer-column {
+  align-items: center;
+  text-align: center;
+}
+.gateway-page .footer-socials {
+  justify-content: center;
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:760px) {
+  .gateway-page .audience-title {
+    font-size: clamp(32px,7vw,46px);
+  }
+}
+/* V1.30 — Gateway photo-only hover zoom. 1.05 = 5%; 1.20 = 20%. */
+
+/* --- Gateway layout and controls — page --- */
+.gateway-page .split-stage {
+  --gateway-photo-hover-scale: 1.12;
+  --gateway-photo-hover-duration: 400ms;
+}
+.gateway-page .audience .photo {
+  transform: scale(1);
+  transform-origin: center;
+  transition: transform var(--gateway-photo-hover-duration) cubic-bezier(.22,1,.36,1);
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (hover:hover) and (pointer:fine) {
+  .gateway-page .audience:hover .photo {
+    transform: scale(var(--gateway-photo-hover-scale));
+  }
+}
+
+/* --- Gateway layout and controls — page --- */
+.gateway-page .audience:focus-visible .photo {
+  transform: scale(var(--gateway-photo-hover-scale));
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (prefers-reduced-motion:reduce) {
+  .gateway-page .audience .photo,
+  .gateway-page .audience:hover .photo,
+  .gateway-page .audience:focus-visible .photo {
+    transform: none;
+    transition: none !important;
+  }
+}

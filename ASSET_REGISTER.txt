@@ -1,0 +1,16 @@
+GCG V1.38 — Active image assets
+
+assets/aboutus-connected-talent.webp: aboutus.html
+assets/approved-student-hero.png: styles.css
+assets/approved-student-hero.webp: gateway.css
+assets/corporate-collaboration-hero.webp: organizations.html
+assets/gateway-institutional-complex.webp: gateway.css
+assets/getcertifiedglobal_logo.png: aboutus.html, howitworks.html, index.html, individuals.html, organizations.html, proctorfeefree.html
+assets/howitworks-headphones-student.webp: howitworks.html
+assets/howitworks-readiness-laptop.webp: howitworks.html
+assets/proctor-free-male-hero.webp: proctorfeefree.css
+
+Audit: 9 retained; 0 removed.
+All existing image files have active source references.
+
+The PNG and WebP student photographs are both retained: the individual hero and gateway currently use separate assets.

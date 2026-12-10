@@ -1,0 +1,1063 @@
+/* Proctor Fee FREE — PAGE CONTENT ONLY; navigation and footer inherited unchanged from styles.css. */
+
+/* --- Proctor Fee FREE page — page --- */
+.pff-page {
+  color: #0e3360;
+  background: #fff;
+  overflow: hidden;
+}
+.pff-page * {
+  box-sizing: border-box;
+}
+
+/* --- Proctor Fee FREE page — wrap --- */
+.pff-wrap {
+  width: min(1200px,calc(100% - 64px));
+  margin: auto;
+}
+
+/* --- Proctor Fee FREE page — page --- */
+.pff-page h1,
+.pff-page h2,
+.pff-page h3,
+.pff-page p {
+  margin-top: 0;
+}
+.pff-page a {
+  transition: background .25s,color .25s,transform .25s,border-color .25s;
+}
+
+/* --- Proctor Fee FREE page — hero --- */
+.pff-hero {
+  width: min(1370px,calc(100% - 64px));
+  margin: 0 auto;
+  padding: 64px 0 68px;
+  display: grid;
+  grid-template-columns: 1fr 1.02fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* --- Proctor Fee FREE page — eyebrow --- */
+.pff-eyebrow {
+  color: #3f7727;
+  font-size: 12px;
+  letter-spacing: .18em;
+  font-weight: 850;
+}
+
+/* --- Proctor Fee FREE page — hero --- */
+.pff-hero h1 {
+  font-size: clamp(54px,6.3vw,101px);
+  line-height: 1.03;
+  letter-spacing: -.055em;
+  margin: 12px 0 22px;
+  color: #0e3360;
+  font-weight: 900;
+}
+.pff-hero h1 span {
+  color: #3f7727;
+}
+
+/* --- Proctor Fee FREE page — lede --- */
+.pff-lede {
+  max-width: 620px;
+  font-size: clamp(19px,2.1vw,26px);
+  line-height: 1.38;
+  font-weight: 700;
+  color: #163753;
+}
+.pff-lede strong {
+  color: #3f7727;
+}
+
+/* --- Proctor Fee FREE page — bullets --- */
+.pff-bullets {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 24px 0 27px;
+}
+.pff-bullets>span {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding: 9px 12px 9px 9px;
+  background: #f0f6ec;
+  border: 1px solid #dce8d5;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 750;
+  max-width: 195px;
+  line-height: 1.3;
+  color: #15324e;
+}
+.pff-bullets b {
+  width: 23px;
+  height: 23px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #3f7727;
+  border-radius: 50%;
+  color: #3f7727;
+  font-size: 13px;
+  flex: none;
+}
+
+/* --- Proctor Fee FREE page — actions --- */
+.pff-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  margin-top: 32px;
+}
+
+/* --- Proctor Fee FREE page — primary --- */
+.pff-primary,
+.pff-outline {
+  min-height: 52px;
+  padding: 14px 23px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 850;
+}
+.pff-primary {
+  background: #3f7727;
+  color: #fff;
+  border: 2px solid #3f7727;
+  box-shadow: 0 10px 24px rgba(63,119,39,.17);
+}
+.pff-primary:hover,
+.pff-primary:focus-visible {
+  background: #c2953b;
+  color: #0e3360;
+  border-color: #c2953b;
+  transform: translateY(-2px);
+}
+
+/* --- Proctor Fee FREE page — outline --- */
+.pff-outline {
+  background: #fff;
+  color: #0e3360;
+  border: 2px solid #3f7727;
+}
+.pff-outline:hover,
+.pff-outline:focus-visible {
+  background: #eaf4e3;
+  transform: translateY(-2px);
+}
+
+/* --- Proctor Fee FREE page — hero note --- */
+.pff-hero-note {
+  font-size: 12px;
+  letter-spacing: .02em;
+  color: #516575;
+  margin-top: 27px !important;
+}
+
+/* --- Proctor Fee FREE page — hero media --- */
+.pff-hero-media {
+  height: 510px;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  justify-content: end;
+}
+
+/* --- Proctor Fee FREE page — media --- */
+.pff-media-photo {
+  position: absolute;
+  inset: 0 0 30px 0;
+  z-index: -2;
+  border-radius: 27px;
+  background: #f0f7e8 url("assets/proctor-free-male-hero.webp") center center/cover no-repeat;
+  box-shadow: 0 16px 44px rgba(15,51,65,.12);
+}
+
+/* --- Proctor Fee FREE page — hero media --- */
+.pff-hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 30px 0;
+  border-radius: 27px;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(0deg,rgba(14,51,96,.30),transparent 55%);
+}
+
+/* --- Proctor Fee FREE page — free --- */
+.pff-free-seal {
+  position: absolute;
+  right: -17px;
+  top: 14px;
+  width: 180px;
+  height: 180px;
+  background: linear-gradient(165deg,#0a5630,#123a27);
+  border: 8px double #e0c486;
+  box-shadow: 0 10px 34px rgba(8,38,22,.24);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #fff;
+  text-align: center;
+  transform: rotate(7deg);
+}
+.pff-free-seal span,
+.pff-free-seal small {
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: .08em;
+}
+.pff-free-seal strong {
+  font-size: 44px;
+  color: #b9e743;
+  line-height: 1;
+}
+
+/* --- Proctor Fee FREE page — media --- */
+.pff-media-quote {
+  width: min(88%,390px);
+  margin: 0 26px 0 0;
+  padding: 17px 19px;
+  background: #0e3360;
+  border: 1px solid #b8dd52;
+  box-shadow: 0 12px 24px rgba(11,37,59,.16);
+  border-radius: 19px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.pff-media-quote>span {
+  font-size: 40px;
+  line-height: 1;
+  color: #b9e743;
+}
+.pff-media-quote p {
+  margin: 0 !important;
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+.pff-media-quote strong {
+  color: #b9e743;
+}
+
+/* --- Proctor Fee FREE page — section --- */
+.pff-section {
+  padding: 45px 0;
+}
+
+/* --- Proctor Fee FREE page — section heading --- */
+.pff-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 29px;
+}
+.pff-section-heading h2 {
+  font-size: clamp(20px,2.2vw,29px);
+  font-weight: 900;
+  line-height: 1.18;
+  color: #0e3360;
+  margin: 0;
+  white-space: nowrap;
+}
+.pff-section-heading em {
+  font-style: normal;
+  color: #3f7727;
+}
+
+/* --- Proctor Fee FREE page — rule --- */
+.pff-rule {
+  flex: 1;
+  height: 1px;
+  background: #adce99;
+  max-width: 250px;
+}
+
+/* --- Proctor Fee FREE page — savings --- */
+.pff-savings-card {
+  background: linear-gradient(115deg,#f0f5eb,#fcfdf8);
+  border: 1px solid #e2eada;
+  border-radius: 26px;
+  padding: 24px 36px;
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+.pff-savings-stamp {
+  width: 180px;
+  height: 155px;
+  flex: none;
+  transform: rotate(-7deg);
+  border-radius: 22px;
+  background: #0e3360;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  box-shadow: 0 9px 26px rgba(12,45,72,.16);
+  font-size: 13px;
+  font-weight: 850;
+  text-align: center;
+  letter-spacing: .03em;
+}
+.pff-savings-stamp strong {
+  font-size: 60px;
+  line-height: 1.1;
+  color: #a7d844;
+}
+.pff-savings-stamp span:last-child {
+  max-width: 110px;
+}
+.pff-savings-content {
+  flex: 1;
+  min-width: 0;
+}
+.pff-savings-content h2 {
+  font-size: 20px;
+  margin-bottom: 22px;
+}
+.pff-savings-items {
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  gap: 5px;
+}
+.pff-savings-items span {
+  min-height: 84px;
+  border-left: 1px solid #d8e3d0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 26px;
+  color: #0e3360;
+  text-align: center;
+}
+.pff-savings-items span:first-child {
+  border: 0;
+}
+.pff-savings-items small {
+  font-size: 11px;
+  font-weight: 750;
+  line-height: 1.35;
+  max-width: 95px;
+}
+/* V1.16 — CERTIFICATION PATH SECTION wrapped in approved GCG darker blue to increase visual separation. */
+
+/* --- Proctor Fee FREE page — paths --- */
+.pff-paths {
+  padding: 58px 0;
+  background: #0e3360;
+}
+.pff-paths .pff-section-heading h2 {
+  color: #fff;
+}
+.pff-paths .pff-section-heading em {
+  color: #b9e743;
+}
+.pff-paths .pff-rule {
+  background: rgba(185,231,67,.45);
+}
+
+/* --- Proctor Fee FREE page — section intro --- */
+.pff-section-intro {
+  text-align: center;
+  font-size: 15px;
+  color: #c9d9e4;
+  margin: -6px auto 25px;
+  max-width: 760px;
+}
+
+/* --- Proctor Fee FREE page — path --- */
+.pff-path-grid {
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  gap: 12px;
+}
+.pff-path-grid a {
+  border: 1px solid #d3dfe8;
+  box-shadow: 0 5px 18px rgba(0,0,0,.08);
+  background: #fff;
+  padding: 17px 10px;
+  border-radius: 17px;
+  min-height: 133px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.3;
+  font-weight: 750;
+  color: #223f56;
+}
+.pff-path-grid a:hover,
+.pff-path-grid a:focus-visible {
+  border-color: #296a3c;
+  background: var(--benefit-yellow);
+  transform: translateY(-4px);
+}
+.pff-path-icon {
+  height: 37px;
+  display: grid;
+  place-items: center;
+  color: #116a42;
+  font-weight: 900;
+  font-size: 24px;
+}
+.pff-path-icon.microsoft {
+  color: #0078d4;
+}
+.pff-path-icon.adobe {
+  color: #ed1c24;
+  font-size: 35px;
+}
+.pff-path-icon.autodesk {
+  color: #172b3b;
+}
+.pff-path-icon.cisco {
+  color: #1687b7;
+}
+.pff-path-icon.ic3 {
+  color: #3e7e22;
+}
+.pff-path-icon.intuit {
+  color: #1766a6;
+  font-size: 18px;
+}
+.pff-path-icon.esb {
+  color: #795c25;
+}
+.pff-path-icon.pmi {
+  color: #d7413b;
+}
+.pff-path-icon.unity {
+  color: #1d2832;
+}
+.pff-path-icon.skills {
+  color: #456caa;
+}
+
+/* --- Proctor Fee FREE page — view --- */
+.pff-view-all {
+  display: flex;
+  width: max-content;
+  margin: 23px auto 0;
+  background: #fff;
+  color: #0e3360;
+  border-color: #b9e743;
+}
+.pff-view-all:hover,
+.pff-view-all:focus-visible {
+  background: #f4d35e;
+  color: #0e3360;
+  border-color: #296a3c;
+}
+
+/* --- Proctor Fee FREE page — compare --- */
+.pff-compare {
+  padding-top: 46px;
+  padding-bottom: 36px;
+}
+.pff-compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 50px 1fr;
+  align-items: center;
+  gap: 0;
+}
+.pff-compare-card {
+  padding: 27px 31px;
+  border-radius: 20px;
+  min-height: 220px;
+}
+.pff-compare-bad {
+  background: #0e3360;
+  color: #fff;
+}
+.pff-compare-good {
+  background: #eef6e9;
+  color: #0e3360;
+  border: 2px solid #7ea947;
+}
+.pff-compare-label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: .08em;
+  font-weight: 900;
+  opacity: .84;
+}
+.pff-compare-card h3 {
+  font-size: 23px;
+  margin: 9px 0 18px;
+}
+.pff-compare-card p {
+  font-size: 14px;
+  margin-bottom: 7px;
+  font-weight: 650;
+}
+.pff-compare-card strong {
+  display: block;
+  margin-top: 16px;
+  color: #b7e34f;
+  font-size: 17px;
+}
+.pff-compare-good strong {
+  color: #3f7727;
+}
+
+/* --- Proctor Fee FREE page — versus --- */
+.pff-versus {
+  position: relative;
+  z-index: 1;
+  background: #0e3360;
+  border: 4px solid #fff;
+  color: #fff;
+  border-radius: 50%;
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  margin-left: -6px;
+  margin-right: -6px;
+  font-weight: 900;
+  box-shadow: 0 5px 20px rgba(14,51,96,.2);
+}
+
+/* --- Proctor Fee FREE page — disclaimer --- */
+.pff-disclaimer {
+  font-size: 12px;
+  color: #5b6b78;
+  margin: 15px 0 0;
+  text-align: center;
+}
+
+/* --- Proctor Fee FREE page — faq --- */
+.pff-faq-items {
+  border: 1px solid #d9e5d7;
+  border-radius: 17px;
+  overflow: hidden;
+}
+.pff-faq details+details {
+  border-top: 1px solid #d9e5d7;
+}
+.pff-faq summary {
+  list-style: none;
+  cursor: pointer;
+  background: #fff;
+  color: #0e3360;
+  padding: 19px 24px;
+  font-size: 15px;
+  font-weight: 800;
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  transition: background .26s;
+}
+.pff-faq summary::-webkit-details-marker {
+  display: none;
+}
+.pff-faq summary:after {
+  content: "+";
+  color: #3f7727;
+  font-size: 22px;
+  line-height: 1;
+}
+.pff-faq details[open] summary:after {
+  content: "−";
+}
+.pff-faq details[open] summary,
+.pff-faq summary:hover,
+.pff-faq summary:focus-visible {
+  background: #eaf4e3;
+}
+.pff-faq details p {
+  padding: 0 24px 19px;
+  margin: 0;
+  color: #354d60;
+  font-size: 14px;
+  line-height: 1.6;
+}
+/* V1.16 — TRUST / PROOF STRIP formatting refined to prevent overlap, especially on the 25,000+ proof item. */
+
+/* --- Proctor Fee FREE page — proof --- */
+.pff-proof {
+  background: #0e3360;
+  color: #fff;
+  padding: 23px 0;
+}
+.pff-proof-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
+}
+.pff-proof-grid span {
+  display: grid;
+  grid-template-columns: minmax(34px,max-content) minmax(0,1fr);
+  column-gap: 14px;
+  align-items: center;
+  border-right: 1px solid rgba(255,255,255,.25);
+  padding: 0 14px;
+}
+.pff-proof-grid span:last-child {
+  border-right: 0;
+}
+.pff-proof-grid b {
+  grid-row: span 2;
+  font-size: 20px;
+  color: #e0c486;
+  line-height: 1;
+  align-self: center;
+  justify-self: start;
+  min-width: max-content;
+}
+.pff-proof-grid strong {
+  font-size: 11px;
+  line-height: 1.35;
+}
+.pff-proof-grid small {
+  font-size: 10px;
+  line-height: 1.35;
+  color: #c9d9e4;
+}
+
+/* --- Proctor Fee FREE page — end --- */
+.pff-end {
+  background: #f7faf5;
+  padding: 35px 0;
+}
+.pff-end-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.pff-end .pff-eyebrow {
+  margin-bottom: 8px;
+}
+.pff-end h2 {
+  font-size: clamp(22px,2.7vw,35px);
+  line-height: 1.15;
+  margin-bottom: 5px;
+}
+.pff-end h2 em {
+  font-style: normal;
+  color: #3f7727;
+}
+.pff-end p:last-child {
+  font-size: 14px;
+  color: #516474;
+  margin: 0;
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:1080px) {
+  .pff-hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .pff-path-grid {
+    grid-template-columns: repeat(4,1fr);
+  }
+  .pff-savings-items {
+    grid-template-columns: repeat(3,1fr);
+  }
+  .pff-savings-items span:nth-child(4) {
+    border: 0;
+  }
+}
+@media (max-width:780px) {
+  .pff-wrap,
+  .pff-hero {
+    width: min(100% - 32px,100%);
+  }
+  .pff-hero {
+    grid-template-columns: 1fr;
+    padding: 38px 0 50px;
+  }
+  .pff-hero h1 {
+    font-size: clamp(47px,10vw,70px);
+  }
+  .pff-hero-media {
+    height: 390px;
+  }
+  .pff-free-seal {
+    width: 130px;
+    height: 130px;
+    right: 5px;
+    top: 10px;
+  }
+  .pff-free-seal strong {
+    font-size: 34px;
+  }
+  .pff-free-seal span,
+  .pff-free-seal small {
+    font-size: 8px;
+  }
+  .pff-section {
+    padding: 32px 0;
+  }
+  .pff-section-heading {
+    gap: 10px;
+  }
+  .pff-section-heading h2 {
+    white-space: normal;
+  }
+  .pff-savings-card {
+    padding: 20px;
+    gap: 20px;
+    flex-direction: column;
+  }
+  .pff-path-grid {
+    grid-template-columns: repeat(3,1fr);
+  }
+  .pff-compare-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .pff-versus {
+    margin: -12px auto;
+    z-index: 2;
+  }
+  .pff-proof-grid {
+    grid-template-columns: repeat(2,1fr);
+    row-gap: 18px;
+  }
+  .pff-paths {
+    padding: 42px 0;
+  }
+  .pff-end-inner {
+    display: block;
+  }
+  .pff-end .pff-primary {
+    margin-top: 20px;
+  }
+}
+@media (max-width:480px) {
+  .pff-lede {
+    font-size: 18px;
+  }
+  .pff-bullets {
+    display: grid;
+  }
+  .pff-bullets>span {
+    max-width: none;
+  }
+  .pff-hero-media {
+    height: 310px;
+  }
+  .pff-media-quote {
+    width: 92%;
+    margin: 0 auto;
+  }
+  .pff-path-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .pff-savings-items {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .pff-proof-grid {
+    grid-template-columns: 1fr;
+  }
+  .pff-proof-grid span {
+    border-right: 0;
+    padding: 0 6px;
+  }
+  .pff-proof-grid b {
+    font-size: 18px;
+  }
+  .pff-compare-card {
+    padding: 22px;
+  }
+  .pff-savings-stamp {
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .pff-page a,
+  .pff-faq summary {
+    transition: none !important;
+  }
+}
+/* Page-specific integration: prevent inherited index headline nowrap and clear fixed navigation at anchors. */
+
+/* --- Proctor Fee FREE page — page --- */
+.pff-page h1 {
+  white-space: normal;
+}
+.pff-page [id] {
+  scroll-margin-top: calc(var(--cert-scroll-nav-clearance) + var(--cert-scroll-gap));
+}
+/* V1.14 — HOW IT WORKS BUTTON: match approved master index secondary CTA. */
+
+/* --- Proctor Fee FREE page — page --- */
+.pff-page .pff-how-button {
+  border-color: #296a3c;
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+.pff-page .pff-how-button:hover,
+.pff-page .pff-how-button:focus-visible {
+  background: var(--benefit-yellow);
+  color: var(--gcg-navy);
+  border-color: #296a3c;
+  box-shadow: 0 6px 16px rgba(91, 65, 12, .18);
+  transform: none;
+}
+/* V1.14 — FOUR-STEP BENEFITS STRIP: shared master palette and hover logic. */
+
+/* --- Proctor Fee FREE page — steps --- */
+.pff-steps {
+  padding-bottom: 0;
+}
+
+/* --- Proctor Fee FREE page — step --- */
+.pff-step-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: var(--benefit-green);
+  width: 100%;
+}
+.pff-step {
+  min-width: 0;
+  min-height: 210px;
+  text-align: center;
+  padding: 24px clamp(16px, 2.5vw, 36px);
+  position: relative;
+  background: var(--benefit-green);
+  color: var(--benefit-yellow);
+  outline-offset: -4px;
+  transition: background-color .23s ease, color .23s ease;
+}
+.pff-step + .pff-step::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 24%;
+  height: 52%;
+  width: 1px;
+  background: rgba(224, 196, 134, .38);
+  transition: background-color .23s ease;
+}
+.pff-step-number {
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  margin: 0 auto 9px;
+  font-size: 14px;
+  font-weight: 900;
+}
+.pff-step-icon {
+  font-size: 45px;
+  line-height: 1.15;
+  color: inherit;
+  margin: 0 0 13px;
+  font-weight: 800;
+}
+.pff-step h3 {
+  font-size: clamp(16px,1.5vw,21px);
+  margin: 0 0 8px;
+  font-weight: 800;
+  color: inherit;
+}
+.pff-step p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: inherit;
+  max-width: 235px;
+  margin: auto;
+}
+.pff-step:hover,
+.pff-step:focus-visible {
+  background: var(--benefit-hover-bg);
+  color: var(--benefit-hover-ink);
+}
+.pff-step:focus-visible {
+  outline: 3px solid #A8D832;
+}
+.pff-step:hover::before,
+.pff-step:focus-visible::before,
+.pff-step:hover + .pff-step::before,
+.pff-step:focus-visible + .pff-step::before {
+  background: rgba(63,119,39,.18);
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:850px) {
+  .pff-step-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .pff-step:nth-child(3)::before {
+    display: none;
+  }
+  .pff-step:nth-child(n/**/+3) {
+    border-top: 1px solid rgba(224,196,134,.38);
+  }
+}
+@media (max-width:480px) {
+  .pff-step-grid {
+    grid-template-columns: 1fr;
+  }
+  .pff-step {
+    min-height: 0;
+    padding: 24px 20px;
+  }
+  .pff-step + .pff-step::before {
+    display: none;
+  }
+  .pff-step + .pff-step {
+    border-top: 1px solid rgba(224,196,134,.38);
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .pff-step,
+  .pff-step::before,
+  .pff-page .pff-how-button {
+    transition: none !important;
+  }
+}
+/* V1.15 — PURCHASE COMPARISON: Option 3, GCG dominant choice. */
+
+/* --- Proctor Fee FREE page — compare --- */
+.pff-compare-grid {
+  grid-template-columns: minmax(0,1fr) 50px minmax(0,1.25fr);
+  align-items: center;
+}
+.pff-compare-card {
+  padding: clamp(22px,3vw,38px);
+  min-width: 0;
+}
+.pff-compare-bad {
+  background: #f2f3f1;
+  color: #526467;
+  border: 1px solid #d1d7d0;
+}
+.pff-compare-good {
+  background: var(--benefit-green);
+  color: #fff;
+  border: 2px solid var(--benefit-green);
+}
+.pff-compare-card .pff-compare-label {
+  font-size: clamp(20px,2.4vw,32px);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+  opacity: 1;
+  margin: 0 0 18px;
+  font-weight: 850;
+}
+.pff-compare-good .pff-compare-label {
+  color: var(--benefit-yellow);
+}
+.pff-compare-card h3 {
+  font-size: 18px;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 14px;
+  margin: 0 0 18px;
+}
+.pff-compare-bad strong {
+  color: inherit;
+  border-top: 1px solid #d1d7d0;
+  padding-top: 16px;
+}
+.pff-compare-saving {
+  border-top: 1px solid rgba(255,255,255,.4);
+  margin-top: 20px;
+  padding-top: 18px;
+  color: var(--benefit-yellow);
+}
+.pff-compare-saving span {
+  font-size: 13px;
+  font-weight: 850;
+  letter-spacing: .08em;
+}
+.pff-compare-saving strong {
+  color: inherit;
+  font-size: clamp(42px,5vw,66px);
+  line-height: 1;
+  margin: 5px 0 20px;
+}
+.pff-compare-cta {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  color: var(--benefit-hover-ink);
+  border: 2px solid #296a3c;
+  border-radius: 9px;
+  padding: 13px 20px;
+  font-size: 14px;
+  font-weight: 800;
+  transition: background-color 200ms ease,color 200ms ease,border-color 200ms ease,box-shadow 200ms ease;
+}
+.pff-compare-cta:hover,
+.pff-compare-cta:focus-visible {
+  background: var(--benefit-yellow);
+  color: var(--gcg-navy);
+  box-shadow: 0 6px 16px rgba(91,65,12,.18);
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:780px) {
+  .pff-compare-grid {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .pff-compare-cta {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .pff-compare-cta {
+    transition: none !important;
+  }
+}
+/* V1.18 — proof-strip alignment, certification hover and hero seal refinement */
+
+/* --- Proctor Fee FREE page — proof --- */
+.pff-proof-grid span {
+  grid-template-rows: auto auto;
+  align-content: center;
+}
+.pff-proof-grid b {
+  font-size: 20px;
+}
+.pff-proof-grid span:nth-child(2) strong {
+  grid-row: span 2;
+  align-self: center;
+}
+.pff-proof-grid span:not(:nth-child(2)) b {
+  font-size: 20px;
+  font-weight: inherit;
+}
+
+/* --- Proctor Fee FREE page — free --- */
+.pff-free-seal small {
+  line-height: 1.15;
+  display: block;
+  max-width: 80%;
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:480px) {
+  .pff-proof-grid b,
+  .pff-proof-grid span:not(:nth-child(2)) b {
+    font-size: 18px;
+  }
+}

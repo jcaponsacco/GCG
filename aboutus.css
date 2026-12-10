@@ -1,0 +1,454 @@
+/* V1.22 About Us — page-specific layout; shared GCG header and footer unchanged. */
+
+/* --- About Us page — page --- */
+.about-page {
+  background: white;
+  color: #112b41;
+  overflow: hidden;
+}
+
+/* --- About Us page — wrap --- */
+.about-wrap {
+  width: min(1200px,91%);
+  margin: auto;
+}
+
+/* --- About Us page — page --- */
+.about-page h1,
+.about-page h2,
+.about-page h3,
+.about-page p {
+  margin-top: 0;
+}
+.about-page h1 {
+  font-size: clamp(36px,4.1vw,60px);
+  line-height: 1.08;
+  white-space: normal;
+  letter-spacing: -.045em;
+  color: #0e3360;
+}
+.about-page h2 {
+  font-size: clamp(27px,3vw,42px);
+  line-height: 1.13;
+  letter-spacing: -.035em;
+  color: #0e3360;
+}
+.about-page h1 span,
+.about-page h2 span {
+  color: var(--benefit-green);
+}
+.about-page p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #40566a;
+}
+.about-page .about-eyebrow {
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: .18em;
+  color: var(--benefit-green);
+  margin-bottom: 16px;
+}
+
+/* --- About Us page — hero --- */
+.about-hero {
+  padding: 66px 0;
+  background: linear-gradient(120deg,#fff,#edf4e9);
+}
+
+/* --- About Us page — hero grid --- */
+.about-hero-grid,
+.about-split {
+  display: grid;
+  grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr);
+  gap: clamp(25px,5vw,75px);
+  align-items: center;
+}
+
+/* --- About Us page — page --- */
+.about-page .about-lead {
+  font-size: 20px;
+  max-width: 650px;
+}
+
+/* --- About Us page — actions --- */
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* --- About Us page — btn --- */
+.about-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 20px;
+  min-height: 50px;
+  border: 2px solid #296a3c;
+  border-radius: 9px;
+  background: var(--benefit-green);
+  color: white;
+  font-weight: 750;
+  font-size: 14px;
+  transition: background-color 200ms,color 200ms,border-color 200ms;
+  text-align: center;
+}
+
+/* --- About Us page — outline --- */
+.about-outline {
+  background: white;
+  color: #0e3360;
+}
+
+/* --- About Us page — btn --- */
+.about-btn:hover,
+.about-btn:focus-visible {
+  background: var(--benefit-yellow);
+  color: #0e3360;
+  border-color: #296a3c;
+}
+
+/* --- About Us page — hero art --- */
+.about-hero-art {
+  background: #0e3360;
+  border-radius: 28px;
+  padding: 20px 25px 28px;
+  box-shadow: 0 16px 40px #0e336026;
+  text-align: center;
+}
+.about-hero-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.about-hero-art p {
+  color: #fff;
+  font-size: 15px;
+  letter-spacing: .1em;
+  margin: 0;
+}
+.about-hero-art strong {
+  color: #f4d35e;
+  font-size: clamp(17px,2vw,24px);
+}
+
+/* --- About Us page — section --- */
+.about-section {
+  padding: 64px 0;
+  scroll-margin-top: 100px;
+}
+
+/* --- About Us page — services --- */
+.about-services {
+  background: #f0f6ec;
+}
+
+/* --- About Us page — service --- */
+.about-service-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+.about-service-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  color: #0e3360;
+}
+.about-service-list svg {
+  width: 27px;
+  height: 27px;
+  flex: none;
+  stroke: var(--benefit-green);
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* --- About Us page — heading --- */
+.about-heading {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+/* --- About Us page — why --- */
+.about-why {
+  padding-top: 60px;
+}
+
+/* --- About Us page — benefits --- */
+.about-benefits {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  background: var(--benefit-green);
+}
+.about-benefits article {
+  padding: 30px clamp(18px,3vw,45px);
+  min-width: 0;
+  min-height: 205px;
+  color: var(--benefit-yellow);
+  background: var(--benefit-green);
+  border-right: 1px solid #e0c48660;
+  transition: background-color .23s,color .23s;
+  outline-offset: -4px;
+}
+.about-benefits article:last-child {
+  border: 0;
+}
+.about-benefits article:hover,
+.about-benefits article:focus-visible {
+  color: var(--benefit-hover-ink);
+  background: var(--benefit-hover-bg);
+}
+.about-benefits svg,
+.about-values svg,
+.about-audience-grid svg {
+  width: 45px;
+  height: 45px;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.about-benefits h3 {
+  font-size: 19px;
+  margin: 14px 0 8px;
+}
+.about-benefits p {
+  color: inherit;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* --- About Us page — audiences --- */
+.about-audiences {
+  background: #0e3360;
+}
+.about-audiences .about-eyebrow {
+  color: #e0c486;
+}
+.about-audiences h2 {
+  color: white;
+}
+.about-audiences h2 span {
+  color: var(--benefit-yellow);
+}
+
+/* --- About Us page — audience --- */
+.about-audience-grid,
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 15px;
+}
+.about-audience-grid article,
+.about-values article {
+  border-radius: 17px;
+  padding: 25px;
+  background: white;
+  border: 1px solid #dbe5d9;
+  color: var(--benefit-green);
+}
+.about-audience-grid article {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 110px;
+}
+.about-audience-grid svg {
+  flex: none;
+  width: 36px;
+  height: 36px;
+}
+.about-audience-grid h3,
+.about-values h3 {
+  color: #0e3360;
+  font-size: 17px;
+  line-height: 1.35;
+  margin: 0;
+}
+
+/* --- About Us page — values --- */
+.about-values h3 {
+  margin: 14px 0 8px;
+  font-size: 22px;
+}
+.about-values p {
+  margin: 0;
+  font-size: 15px;
+}
+
+/* --- About Us page — close --- */
+.about-close {
+  padding-top: 0;
+}
+.about-close-panel {
+  background: #0e3360;
+  border-radius: 22px;
+  padding: 35px;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-items: center;
+  gap: 20px;
+}
+.about-close-panel h2,
+.about-close-panel p {
+  color: white;
+}
+.about-close-panel .about-eyebrow {
+  color: #e0c486;
+}
+.about-close-panel p:last-child {
+  margin: 0;
+}
+.about-close-panel .about-actions {
+  margin: 0;
+  flex-direction: column;
+}
+
+/* --- About Us page — page --- */
+.about-page :focus-visible {
+  outline: 3px solid #c2953b;
+  outline-offset: 3px;
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:850px) {
+  .about-hero-grid,
+  .about-split,
+  .about-close-panel {
+    grid-template-columns: 1fr;
+  }
+  .about-hero-art {
+    max-width: 520px;
+    width: 100%;
+    margin: auto;
+  }
+  .about-benefits,
+  .about-audience-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .about-close-panel .about-actions {
+    flex-direction: row;
+  }
+  .about-section {
+    padding: 45px 0;
+  }
+  .about-close {
+    padding-top: 0;
+  }
+}
+@media (max-width:560px) {
+  .about-benefits,
+  .about-audience-grid,
+  .about-values {
+    grid-template-columns: 1fr;
+  }
+  .about-benefits article {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid #e0c48660;
+    padding: 23px;
+  }
+  .about-hero {
+    padding: 40px 0;
+  }
+  .about-hero-art {
+    padding: 12px;
+  }
+  .about-close-panel {
+    padding: 24px;
+  }
+  .about-page .about-lead {
+    font-size: 17px;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .about-page * {
+    transition: none !important;
+  }
+}
+/* V1.23 — Concept 2B: Education Meets Industry. Independent photo and network layers. */
+
+/* --- About Us page — hero grid --- */
+.about-hero-grid {
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  gap: clamp(24px,3.5vw,52px);
+}
+
+/* --- About Us page — hero art --- */
+.about-hero-art.about-connected-talent {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 0;
+  background: #0e3360;
+  border-radius: 28px;
+  aspect-ratio: 3/2;
+  max-width: none;
+  width: 100%;
+  margin: 0;
+}
+
+/* --- About Us page — talent --- */
+.about-talent-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* --- About Us page — hero art --- */
+.about-hero-art .about-network-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: var(--about-network-opacity,.18);
+}
+
+/* --- About Us page — connected --- */
+.about-connected-talent::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 13%;
+  background: linear-gradient(0deg,rgba(63,119,39,.22),transparent);
+  pointer-events: none;
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:850px) {
+  .about-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-hero-art.about-connected-talent {
+    max-width: 700px;
+    margin: auto;
+  }
+}
+/* V1.24 — Our Story: approved GCG navy section treatment. */
+
+/* --- About Us page — page --- */
+.about-page #our-story {
+  background: var(--gcg-navy,#0E3360);
+}
+.about-page #our-story .about-eyebrow {
+  color: #E0C486;
+}
+.about-page #our-story h2 {
+  color: #FFFFFF;
+}
+.about-page #our-story h2 span {
+  color: var(--benefit-yellow,#F4D35E);
+}
+.about-page #our-story p:not(.about-eyebrow) {
+  color: #FFFFFF;
+}

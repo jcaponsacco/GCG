@@ -1,0 +1,568 @@
+/* Corporate page — shared master styles remain unchanged */
+
+/* --- Institutional page --- */
+.institutional-page {
+  --org-navy: #0E3360;
+  --org-deep: #0B253B;
+  --org-yellow: #F4D35E;
+  --org-green: #3F7727;
+  --org-photo-width: 57%;
+  --org-hero-height: 570px;
+}
+
+/* --- Institutional main --- */
+.institutional-main {
+  color: var(--org-navy);
+}
+
+/* --- Corporate page — hero --- */
+.org-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: var(--org-hero-height);
+  background: var(--org-navy);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+}
+
+/* --- Corporate page — hero art --- */
+.org-hero-art {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: var(--org-photo-width);
+  z-index: -2;
+  overflow: hidden;
+}
+.org-hero-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* --- Corporate page — hero --- */
+.org-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    #0e3360 0%,
+    #0e3360 39%,
+    rgba(14,51,96,.94) 45%,
+    rgba(14,51,96,.25) 62%,
+    transparent 78%
+  );
+}
+
+/* --- Corporate page — hero content --- */
+.org-hero-content {
+  padding: 64px 0 105px 5%;
+  width: 57%;
+  position: relative;
+  z-index: 2;
+}
+
+/* --- Corporate page — eyebrow --- */
+.org-eyebrow,
+.org-section-eyebrow {
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: .18em;
+  color: #3f7727;
+  margin: 0 0 17px;
+}
+.org-eyebrow {
+  color: var(--org-yellow);
+}
+
+/* --- Corporate page — hero --- */
+.org-hero h1 {
+  font-size: clamp(35px,4.3vw,65px);
+  line-height: 1.04;
+  letter-spacing: -.045em;
+  white-space: normal;
+  color: white;
+  margin: 0 0 23px;
+  font-weight: 850;
+}
+.org-hero h1 em {
+  font-style: normal;
+  color: var(--org-yellow);
+}
+
+/* --- Corporate page — hero lede --- */
+.org-hero-lede {
+  font-size: clamp(16px,1.6vw,22px);
+  line-height: 1.55;
+  max-width: 560px;
+  margin: 0 0 26px;
+  color: #f3f7fb;
+}
+
+/* --- Corporate page — hero buttons --- */
+.org-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* --- Corporate page — primary --- */
+.org-primary-cta,
+.org-secondary-cta,
+.org-contact>a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  min-height: 50px;
+  border: 2px solid #296a3c;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 800;
+  transition: background-color .2s,color .2s;
+}
+.org-primary-cta,
+.org-contact>a {
+  background: #3f7727;
+  color: white;
+}
+
+/* --- Corporate page — secondary --- */
+.org-secondary-cta {
+  background: white;
+  color: #0e3360;
+}
+
+/* --- Corporate page — primary --- */
+.org-primary-cta:hover,
+.org-secondary-cta:hover,
+.org-contact>a:hover,
+.org-primary-cta:focus-visible,
+.org-secondary-cta:focus-visible,
+.org-contact>a:focus-visible {
+  background: #f4d35e;
+  color: #0e3360;
+}
+
+/* --- Corporate page — sweep --- */
+.org-sweep {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 85px;
+  z-index: 1;
+  pointer-events: none;
+}
+/* V1.1 — Corporate hero: remove the hard solid-to-diagonal transition and use only a left-to-right navy gradient over the hero image. */
+
+/* --- Corporate page — corporate --- */
+.org-corporate {
+  --org-photo-width: 100%;
+  --org-hero-height: 570px;
+}
+.org-corporate .org-hero-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  clip-path: none;
+}
+.org-corporate .org-hero-art img {
+  object-position: center right;
+}
+.org-corporate .org-hero::before {
+  background: linear-gradient(
+    90deg,
+    rgba(11,37,59,.96) 0%,
+    rgba(14,51,96,.92) 18%,
+    rgba(14,51,96,.78) 34%,
+    rgba(14,51,96,.52) 50%,
+    rgba(14,51,96,.22) 66%,
+    rgba(14,51,96,0) 84%
+  );
+}
+.org-corporate .org-hero-content {
+  width: min(52%,680px);
+  padding: 70px 0 112px 5%;
+}
+.org-corporate .org-sweep {
+  height: 88px;
+}
+
+/* --- Corporate page — market --- */
+.org-market-heading {
+  text-align: center;
+  background: #0b253b;
+  color: #f4d35e;
+  font-size: 13px;
+  font-weight: 850;
+  letter-spacing: .18em;
+  padding: 17px 0 0;
+}
+
+/* --- Corporate page — audiences --- */
+.org-audiences {
+  background: #0b253b;
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  padding: 16px 4% 30px;
+  gap: 0;
+}
+
+/* --- Corporate page — audience --- */
+.org-audience {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 16px 12px;
+  gap: 8px;
+  border-right: 1px solid #ffffff25;
+  transition: background-color .23s,color .23s;
+}
+.org-audience:last-child {
+  border-right: 0;
+}
+.org-audience svg {
+  width: 43px;
+  height: 43px;
+  color: #f4d35e;
+}
+.org-audience h2 {
+  font-size: clamp(15px,1.5vw,20px);
+  margin: 0;
+  line-height: 1.2;
+}
+.org-audience p {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #dce7f2;
+  margin: 0;
+}
+.org-audience:hover,
+.org-audience:focus-visible {
+  background: #fff;
+  color: #0e3360;
+}
+.org-audience:hover p,
+.org-audience:focus-visible p,
+.org-audience:hover svg,
+.org-audience:focus-visible svg {
+  color: #0e3360;
+}
+
+/* --- Corporate page — solutions --- */
+.org-solutions,
+.org-about,
+.org-contact {
+  padding: 64px 6%;
+  scroll-margin-top: 100px;
+}
+
+/* --- Corporate page — section head --- */
+.org-section-head {
+  max-width: 760px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+.org-section-head h2,
+.org-about h2,
+.org-contact h2 {
+  font-size: clamp(28px,3vw,43px);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+  margin: 0 0 14px;
+}
+.org-section-head em,
+.org-about em {
+  font-style: normal;
+  color: #3f7727;
+}
+.org-section-head p,
+.org-about p,
+.org-contact p {
+  line-height: 1.6;
+}
+
+/* --- Corporate page — solution --- */
+.org-solution-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+.org-solution-card {
+  background: #f2f5f8;
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #dce5ee;
+}
+.org-solution-card span {
+  font-size: 11px;
+  font-weight: 800;
+  color: #3f7727;
+  letter-spacing: .1em;
+}
+.org-solution-card h3 {
+  font-size: 22px;
+}
+.org-solution-card p {
+  line-height: 1.55;
+}
+
+/* --- Corporate page — about --- */
+.org-about {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 35px;
+  align-items: center;
+  background: #f2f5f8;
+}
+
+/* --- Corporate page — proof --- */
+.org-proof {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 8px;
+}
+.org-proof strong {
+  font-size: 54px;
+  color: #9b741e;
+}
+.org-proof small {
+  display: none;
+}
+
+/* --- Corporate page — contact --- */
+.org-contact {
+  background: #0e3360;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.org-contact em {
+  font-style: normal;
+  color: #f4d35e;
+}
+.org-contact .org-section-eyebrow {
+  color: #f4d35e;
+}
+.org-contact>a {
+  flex: none;
+}
+.org-contact p {
+  max-width: 680px;
+}
+
+/* --- Corporate page — audience --- */
+.org-audience {
+  scroll-margin-top: 110px;
+}
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:800px) {
+  .org-hero {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    align-items: stretch;
+  }
+  .org-hero-content {
+    width: 100%;
+    padding: 34px 6% 30px;
+    order: 0;
+  }
+  .org-hero-art,
+  .org-corporate .org-hero-art {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 360px;
+    order: 1;
+    clip-path: none;
+    border-radius: 0;
+  }
+  .org-hero::before,
+  .org-sweep {
+    height: 45px;
+  }
+  .org-audiences {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 8px;
+  }
+  .org-audience:last-child {
+    grid-column: 1/-1;
+  }
+  .org-audience {
+    border: 0;
+  }
+  .org-solution-grid,
+  .org-about {
+    grid-template-columns: 1fr;
+  }
+  .org-contact {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .org-solutions,
+  .org-about,
+  .org-contact {
+    padding: 40px 6%;
+  }
+}
+@media (max-width:420px) {
+  .org-hero-art,
+  .org-corporate .org-hero-art {
+    height: 275px;
+  }
+  .org-hero h1 {
+    font-size: 35px;
+  }
+  .org-hero-buttons {
+    gap: 8px;
+  }
+  .org-primary-cta,
+  .org-secondary-cta {
+    padding: 12px;
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .institutional-page * {
+    transition: none !important;
+  }
+}
+/* V1.2 — Corporate palette: mirrored photograph and corporate steel-blue palette.
+   The source image, text, gradient, and yellow separator remain independent. */
+
+/* --- Corporate page — corporate --- */
+.org-corporate {
+  --org-steel: #476B86;
+  --org-steel-soft: #E8EFF5;
+  --org-steel-border: #C7D6E2;
+  --org-green: var(--org-steel);
+}
+.org-corporate .org-hero-art img {
+  transform: scaleX(-1);
+  object-position: center left;
+}
+.org-corporate .org-primary-cta,
+.org-corporate .org-contact>a,
+.org-corporate .site-header .shop-button,
+.org-corporate .footer-input-wrap button {
+  background: var(--org-steel);
+  color: #fff;
+  border-color: var(--org-steel);
+  box-shadow: none;
+}
+.org-corporate .org-secondary-cta {
+  border-color: var(--org-steel);
+}
+.org-corporate .org-primary-cta:hover,
+.org-corporate .org-primary-cta:focus-visible,
+.org-corporate .org-secondary-cta:hover,
+.org-corporate .org-secondary-cta:focus-visible,
+.org-corporate .org-contact>a:hover,
+.org-corporate .org-contact>a:focus-visible,
+.org-corporate .site-header .shop-button:hover,
+.org-corporate .site-header .shop-button:focus-visible,
+.org-corporate .footer-input-wrap button:hover,
+.org-corporate .footer-input-wrap button:focus-visible {
+  background: var(--org-yellow);
+  color: var(--org-navy);
+  border-color: var(--org-steel);
+}
+.org-corporate .org-section-eyebrow,
+.org-corporate .org-section-head em,
+.org-corporate .org-about em,
+.org-corporate .org-solution-card span,
+.org-corporate .dropdown-label,
+.org-corporate .desktop-nav>a:hover,
+.org-corporate .desktop-nav>a:focus-visible,
+.org-corporate .nav-trigger:hover,
+.org-corporate .nav-trigger:focus-visible,
+.org-corporate .nav-trigger[aria-expanded=true] {
+  color: var(--org-steel);
+}
+.org-corporate .org-contact .org-section-eyebrow {
+  color: var(--org-yellow);
+}
+.org-corporate .site-header {
+  --nav-pill-gradient-color: var(--org-steel);
+}
+.org-corporate .desktop-nav .dropdown-panel a:hover,
+.org-corporate .desktop-nav .dropdown-panel a:focus-visible,
+.org-corporate .mobile-dropdown-panel {
+  background: var(--org-steel-soft);
+  color: var(--org-navy);
+}
+.org-corporate .mobile-dropdown-panel {
+  border-color: var(--org-steel);
+}
+.org-corporate .trust-strip {
+  background: var(--org-steel-soft);
+  border-color: var(--org-steel-border);
+}
+.org-corporate .trust-strip-icon {
+  color: var(--org-steel);
+}
+.org-corporate .trust-strip-description {
+  color: var(--org-navy);
+}
+.org-corporate .footer-topline {
+  background: linear-gradient(90deg,var(--org-steel),var(--org-yellow));
+}
+.org-corporate .gcg-legal-band {
+  background: var(--org-steel);
+}
+.org-corporate .toast {
+  background: var(--org-navy);
+}
+/* Match the original stacked mobile layout, with enough room for both CTAs. */
+
+/* --- Responsive layout and motion preferences --- */
+@media (max-width:800px) {
+  .org-corporate .org-hero-content {
+    width: 100%;
+    padding: 34px 6% 30px;
+  }
+  .org-corporate .org-sweep {
+    height: 45px;
+  }
+}
+/* V1.32 — Solutions at Scale: independent color-only card hover. */
+
+/* --- Corporate page — corporate --- */
+.org-corporate .org-solution-card {
+  transition: background-color 230ms ease,border-color 230ms ease,color 230ms ease;
+}
+.org-corporate .org-solution-card:hover,
+.org-corporate .org-solution-card:focus-within {
+  background: var(--org-yellow);
+  border-color: var(--org-yellow);
+  color: var(--org-navy);
+}
+.org-corporate .org-solution-card:hover span,
+.org-corporate .org-solution-card:focus-within span {
+  color: var(--org-navy);
+}
+/* V1.33 — Why Get Certified Global: yellow section separation, navy proof for contrast. */
+
+/* --- Corporate page — corporate --- */
+.org-corporate .org-about {
+  background: var(--org-yellow);
+  color: var(--org-navy);
+}
+.org-corporate .org-about .org-section-eyebrow,
+.org-corporate .org-about em,
+.org-corporate .org-about .org-proof strong {
+  color: var(--org-navy);
+}
